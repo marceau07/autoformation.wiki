@@ -68,6 +68,7 @@ php bin/console doctrine:migrations:migrate
 
 # Démarrer le serveur Symfony
 symfony serve -d
+```
 L’application est alors accessible sur http://localhost:8000/
 
 ---
@@ -115,6 +116,11 @@ _**Merci de respecter les conventions de commits et d’ajouter des tests unitai
 - Intégration de ressources multimédia (PDF, vidéos, slides).
 
 - Suivi andragogique et reporting.
+
+---
+
+## 📊 Diagrammes
+![Diagramme de l'application](https://ibb.co/zHRjHyfV)
 
 ---
 
