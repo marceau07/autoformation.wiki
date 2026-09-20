@@ -120,7 +120,7 @@ _**Merci de respecter les conventions de commits et d’ajouter des tests unitai
 ---
 
 ## 📊 Diagrammes
-![Diagramme de l'application](https://ibb.co/zHRjHyfV)
+![Diagramme de l'application](https://i.ibb.co/R40Z4xHT/diagram.png)
 
 ---
 
